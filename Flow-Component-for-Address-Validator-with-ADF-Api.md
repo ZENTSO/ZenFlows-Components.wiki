@@ -57,4 +57,7 @@ You can map as much as up to 10 fields.
 ![image](https://user-images.githubusercontent.com/66179470/180747447-78674cfe-442c-4021-a444-c7ed230b8fba.png)
 
 
+All API Calls will be stored in object name called AFD API Logs:
+![image](https://user-images.githubusercontent.com/66179470/180751147-7a6c8d59-05d5-4907-ac7e-6cfd4c400c70.png)
+
  
