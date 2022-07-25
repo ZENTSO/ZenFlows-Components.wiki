@@ -3,7 +3,8 @@ Then click New default organization level. Then you will need to add Serial, Pas
 
 After you have setup credentials, you need to make sure that you have updated/imported country list into AFD Countries Object.
 ![image](https://user-images.githubusercontent.com/66179470/180747048-4dab7702-999f-40af-a8f6-7485ad07123e.png)
-[New AFD Countries Report-2022-07-25-11-08-14.xlsx](https://github.com/ZENTSO/ZenFlows-Components/files/9180203/New.AFD.Countries.Report-2022-07-25-11-08-14.xlsx)
+[AFD Countries.xlsx](https://github.com/ZENTSO/ZenFlows-Components/files/9180207/AFD.Countries.xlsx)
+
 
 1. For required field = Is required? True/False
 2. For display label for input field = Label
