@@ -1,11 +1,9 @@
 
 First you need to make sure that you have updated/imported country list into AFD Countries Object.
-![image](https://user-images.githubusercontent.com/66179470/188901265-90e27f8d-80c0-4aad-b421-9378c9a0562a.png)
-![image](https://user-images.githubusercontent.com/66179470/188901352-77ccb0ed-40c3-4b5c-a3a4-d62805d5d1a3.png)
-
-
 [AFD Countries.xlsx](https://github.com/ZENTSO/ZenFlows-Components/files/9180207/AFD.Countries.xlsx)
 
+![image](https://user-images.githubusercontent.com/66179470/188901265-90e27f8d-80c0-4aad-b421-9378c9a0562a.png)
+![image](https://user-images.githubusercontent.com/66179470/188901352-77ccb0ed-40c3-4b5c-a3a4-d62805d5d1a3.png)
 
 1. For required field = Is required? True/False
 2. For display label for input field = Label
@@ -20,4 +18,3 @@ First you need to make sure that you have updated/imported country list into AFD
 11. AFD Serial = this is required field and need to supply Serial number given by AFD.
 12. AFD Password = this is required field and need to supply Password given by AFD for Serial.
 
-![image](https://user-images.githubusercontent.com/66179470/180751631-982498db-1e4a-47c2-b72a-dd30d16dd379.png)
