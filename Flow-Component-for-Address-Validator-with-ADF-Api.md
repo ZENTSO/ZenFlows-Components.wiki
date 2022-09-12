@@ -10,7 +10,10 @@ After you have setup credentials, you need to make sure that you have updated/im
 1. You can set default country for your search component. You can find those country codes in Country List as above.
 ![image](https://user-images.githubusercontent.com/66179470/180746717-1f2d8b49-140a-4a36-98b6-d0bab6ee3a1d.png)
 
-2. need to set the values to display on screen. You can set these in AFD Field to map for Output Line 1 to 10.
+2. Need to setup AFD Serial and Password for component. You can also set address field type, valid values are International or Standard.
+![image](https://user-images.githubusercontent.com/66179470/189666958-28c48900-2dbe-4b78-b6bb-8e8e2cccea8c.png)
+
+3. need to set the values to display on screen. You can set these in AFD Field to map for Output Line 1 to 10.
 ![image](https://user-images.githubusercontent.com/66179470/180744947-66bb2aa4-6a59-4328-b44c-d164be63e380.png)
 
 Sample result and fields from AFD Response
@@ -52,10 +55,10 @@ AFD Field to map for Output Line 6 = Postcode
 
 You can map as much as up to 10 fields.
 
-3. You can also set Labels for input fields on screen as below:
+4. You can also set Labels for input fields on screen as below:
 ![image](https://user-images.githubusercontent.com/66179470/180747269-d02105ea-4e08-4a4a-a425-b27f9261b5e3.png)
 
-4. Then you can set selected address values to use in Flow for CRUD. You can set as below:
+5. Then you can set selected address values to use in Flow for CRUD. You can set as below:
 ![image](https://user-images.githubusercontent.com/66179470/180747447-78674cfe-442c-4021-a444-c7ed230b8fba.png)
 
 
