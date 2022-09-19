@@ -16,7 +16,14 @@ After you have setup credentials, you need to make sure that you have updated/im
 3. need to set the values to display on screen. You can set these in AFD Field to map for Output Line 1 to 10.
 ![image](https://user-images.githubusercontent.com/66179470/180744947-66bb2aa4-6a59-4328-b44c-d164be63e380.png)
 
-Sample result and fields from AFD Response
+4. If user need to combined street outputvalues please make sure you set true in following properties
+![image](https://user-images.githubusercontent.com/66179470/191073781-636f58c3-990c-43e4-9c63-3265b1f32361.png)
+
+5. If user want to make how many columns display on screen please set in following property:
+![image](https://user-images.githubusercontent.com/66179470/191073920-14bd2e96-2fe3-4f0f-bbf9-e9d8c548f566.png)
+
+
+Sample result and fields from AFD Response for International Field Type
             "@value": "1",
             "Postcode": "11219-5395",
             "PostcodeFrom": "",
