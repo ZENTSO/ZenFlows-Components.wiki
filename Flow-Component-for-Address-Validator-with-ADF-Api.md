@@ -68,7 +68,8 @@ You can map as much as up to 10 fields.
 5. Then you can set selected address values to use in Flow for CRUD. You can set as below:
 ![image](https://user-images.githubusercontent.com/66179470/180747447-78674cfe-442c-4021-a444-c7ed230b8fba.png)
 
-6. If you want to return crown dependant countries like Isle of Man, Jersey and Guernsey to not return the United Kingdom as the country but instead the Island. Please tick Crown Country.
+6. If you want to return crown dependant countries like Isle of Man, Jersey and Guernsey to not return the United Kingdom as the country but instead the Island. Please select true for Crown Country Enabled.
+![image](https://user-images.githubusercontent.com/66179470/216651447-d150eb7e-6d46-4cec-9ccf-16140ed60e75.png)
 
 All API Calls will be stored in object name called AFD API Logs:
 ![image](https://user-images.githubusercontent.com/66179470/180751147-7a6c8d59-05d5-4907-ac7e-6cfd4c400c70.png)
